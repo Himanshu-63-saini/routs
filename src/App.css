@@ -1,0 +1,440 @@
+*
+{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins";
+}
+header
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  background-color: #000;
+  color: #fff;
+  box-shadow: 0px 0px 15px #000;
+  
+}
+.menu ul li a
+{
+  text-decoration: none;
+  color: #fff;
+  
+}
+.menu ul li{
+  list-style: none;
+  padding: 15px;
+  font-size: 25px;
+  font-weight: bold;
+  margin: 15px;
+}
+/* .menu ul li:hover{
+  background-color: #fff;
+  color: #000;
+  
+} */
+.menu ul{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.logo img{
+  width: 100%;
+  height: 100%;
+
+}
+.logo{
+  width: 100px;
+  height: 80px;
+}
+.banr
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightgray;
+  margin: 3rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+  
+  
+}
+.image_first img
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000;
+}
+.image_first{
+  width: 600px;
+  height: 400px;
+  margin: 3rem;
+  
+}
+.content{
+  margin: 3rem;
+}
+.content h1
+{
+  font-size: 50px;
+  color: #000;
+}
+.content p
+{
+  font-size: 20px;
+  color: #000;
+}
+.content button
+{
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: none;
+  background-color: #000;
+  color: #fff;
+  font-size: 20px;
+  margin-top: 15px;
+}
+.content button:hover
+{
+  background-color: #fff;
+  color: #000;
+}
+hr
+{
+  width: 3px;
+  height: 250px;
+  background-color: #000;
+}
+.main_ab
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 3rem;
+}
+.ab_img img{
+  width: 100%;
+  height: 100%;
+  margin-right: 30px;
+    border-radius: 15px;
+
+  
+}
+.ab_img {
+    width: 670px;
+    height: 220px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 20px 20px 20px;
+}
+.ab_img1 img{
+  width: 100%;
+  height: 100%;
+  margin-right: 30px;
+    border-radius: 15px;
+ 
+  
+}
+.ab_img1
+{
+  width: 730px;
+  height: 220px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px;
+  
+}
+.ab_cont
+{
+  width: 800px;
+  height: 220px;
+  margin: 2rem;
+  box-shadow: 0px 0px 15px #000;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: lightgray
+}
+.ab h1
+{
+ 
+  font-size: 40px;
+  
+  text-align: center;
+ 
+ 
+  
+  
+}
+.ab
+{
+  border:1px solid #000;
+  margin-top: 3rem;
+  width: 170px;
+  margin: auto;
+  background-color: rgb(129, 187, 187);
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+  
+  
+}
+
+.image_parent
+{
+  background-color: lightgray;
+  margin: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+}
+
+.ser
+{
+ 
+  text-align: center;
+}
+.ser h1
+{
+  font-size: 40px;
+  color: #fff;
+}
+.ser h3
+{
+  font-size: 25px;
+  color: #fff;
+}
+
+.boxes
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+ 
+  
+}
+.image
+{
+  width: 250px;
+  height: 200px;
+  margin: 3rem;
+  border-radius: 10px;
+ 
+}
+.image img
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  
+}
+.content h2
+{
+  font-size: 30px;
+  color: #fff;
+}
+.content p
+{
+  font-size: 20px;
+  color: #fff;
+}
+
+.all_parent
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: lightgray;
+  margin: 4rem;
+  margin-top: 5rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+}
+.mid_parent
+{
+ 
+  background-color: #000;
+  margin: 6rem;
+  padding: 3rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+  
+}
+
+.both_pa
+{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.map iframe
+{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.map
+{
+  width: 400px;
+  height: 300px;
+  background-color: lightgray;
+  box-shadow: 0px 0px 15px #000;
+  border-radius: 10px;
+  padding: 20px;
+
+
+}
+
+.form
+{
+  width: 400px;
+  height: 300px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000;
+  background-color: lightgray;
+  padding: 20px;
+}
+input
+{
+  border: none;
+  border-radius: 4px;
+  margin-left: 20px;
+  background: transparent;
+  border-bottom: 2px solid #fff;
+ 
+  /* box-shadow: 0px 0px 15px #000; */
+}
+input::placeholder{
+  font-size: 10pxx;
+  color: #121212;
+}
+label
+{
+  color: #fff;
+  font-size: 20px;
+}
+select
+{
+  border: none;
+  border-radius: 4px;
+  margin-left: 20px;
+  background: transparent;
+  border-bottom: 2px solid #fff;
+ 
+}
+textarea
+{
+  border: none;
+  border-radius: 4px;
+  margin-left: 30px;
+  background: transparent;
+  border-bottom: 2px solid #fff;
+ 
+}
+textarea::placeholder{
+  font-size: 10pxx;
+  color: #121212;
+}
+button
+{
+  border: none;
+  border-radius: 4px;
+  margin-left: 20px;
+  background: black;
+  color: #fff;
+  padding: 10px 25px;
+  /* border-bottom: 2px solid #fff; */
+ 
+  /* box-shadow: 0px 0px 15px #000; */
+}
+.contact
+{
+ border:1px solid #000;
+  margin-top: 3rem;
+  width: 170px;
+  margin: auto;
+  background-color: rgb(129, 187, 187);
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+ 
+}
+.contact h1
+{
+  font-size: 40px;
+  color: #fff;
+  text-align: center;
+  
+}
+.parent_alll
+{
+  background-color: black;
+  margin: 2rem;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+}
+.imagedata img{
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.imagedata
+{
+  width: 300px;
+  height: 200px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+}
+
+.card_parent
+{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.card h2
+{
+  font-size: 30px;
+  color: #fff;
+}
+.card p
+{
+  font-size: 20px;
+  color: #fff;
+}
+.cardparentnew
+{
+  background-color: black;
+  margin: 2rem;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px #000
+}
+
+.footer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center; 
+  background-color: #000;
+  color: #fff;
+  padding: 2rem
+}
+.footer_div{
+  width: 100px;
+}
+
+.footerul{
+  display: block;
+
+}
+.footerul li{
+  list-style: none;
+  margin: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.paracon{
+  color: #000 !important;
+}
